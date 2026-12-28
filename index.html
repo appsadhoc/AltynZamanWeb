@@ -65,6 +65,7 @@ p { margin: 0; }
 
 /* Announcement */
 .announce { display: block; background: var(--accent); color: #FFFFFF; text-decoration: none; text-align: center; }
+.announce[hidden] { display: none; }
 .announce .wrap { padding-top: 13px; padding-bottom: 13px; }
 .announce strong { font-weight: 500; letter-spacing: 0.06em; }
 .announce:hover strong { text-decoration: underline; text-underline-offset: 4px; }
@@ -248,7 +249,14 @@ p { margin: 0; }
   </div>
 </header>
 
-<a class="announce" href="#moorer"><div class="wrap" data-i18n="announce"><strong>New boutique: MooRER</strong> · Now open in Altyn Zaman Business and Shopping Center</div></a>
+<!-- Shown only until the date in data-until (Ashgabat time), then hidden automatically -->
+<a class="announce" id="announce" href="#moorer" data-until="2027-01-28T00:00:00+05:00" hidden><div class="wrap" data-i18n="announce"><strong>New boutique: MooRER</strong> · Now open in Altyn Zaman Business and Shopping Center</div></a>
+<script>
+(function () {
+  var a = document.getElementById('announce');
+  if (Date.now() < Date.parse(a.getAttribute('data-until'))) a.hidden = false;
+})();
+</script>
 
 <main id="top">
 
