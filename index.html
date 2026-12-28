@@ -63,6 +63,12 @@ p { margin: 0; }
 .lang button:first-child { border-left: 0; }
 .lang button[aria-pressed="true"] { background: var(--ink); color: #FFFFFF; }
 
+/* Announcement */
+.announce { display: block; background: var(--accent); color: #FFFFFF; text-decoration: none; text-align: center; }
+.announce .wrap { padding-top: 13px; padding-bottom: 13px; }
+.announce strong { font-weight: 500; letter-spacing: 0.06em; }
+.announce:hover strong { text-decoration: underline; text-underline-offset: 4px; }
+
 /* Hero */
 .hero { padding-top: 80px; padding-bottom: 96px; display: flex; flex-wrap: wrap; gap: 56px; align-items: stretch; }
 .hero-text { flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 26px; }
@@ -244,6 +250,8 @@ p { margin: 0; }
     </div>
   </div>
 </header>
+
+<a class="announce" href="#boutiques"><div class="wrap" data-i18n="announce"><strong>New boutique: MooRER</strong> · Now open in Altyn Zaman Business and Shopping Center</div></a>
 
 <main id="top">
 
@@ -448,6 +456,7 @@ p { margin: 0; }
       nav_gallery: 'Galereýa',
       nav_about: 'Biz barada',
       nav_write: 'Bize ýazyň',
+      announce: '<strong>Täze butik: MooRER</strong> · «Altyn Zaman» söwda we hyzmat ediş merkezinde açyldy',
       hero_label: 'Resmi diler · Aşgabat',
       hero_title: 'Dünýä moda öýleri — resmi taýdan Aşgabatda.',
       hero_text: '«Altyn Zaman Işewürlik Merkezi» Hojalyk jemgyýeti — 16 halkara lýuks we moda brendiniň resmi dileri. Butiklerimiz iki söwda we işewürlik merkezinde ýerleşýär.',
@@ -485,6 +494,7 @@ p { margin: 0; }
       nav_gallery: 'Галерея',
       nav_about: 'О компании',
       nav_write: 'Напишите нам',
+      announce: '<strong>Новый бутик: MooRER</strong> · Открыт в торгово-деловом центре «Altyn Zaman»',
       hero_label: 'Официальный дилер · Ашхабад',
       hero_title: 'Мировые дома моды — официально в Ашхабаде.',
       hero_text: 'Хозяйственное общество «Алтын Заман Ишевирлик Меркези» — официальный дилер 16 международных люксовых и модных брендов с бутиками в двух торгово-деловых центрах.',
