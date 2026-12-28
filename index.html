@@ -132,9 +132,7 @@ p { margin: 0; }
 .gallery-group { font-size: 26px; line-height: 1.2; margin: 0 0 20px; }
 .gallery-grid + .gallery-group { margin-top: 56px; }
 .gallery-grid { display: grid; gap: 28px 16px; }
-.gallery-grid.wide { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-.gallery-grid.wide .gallery-item { grid-column: span 2; }
-.gallery-grid.wide .gallery-item:nth-child(1), .gallery-grid.wide .gallery-item:nth-child(2) { grid-column: span 3; }
+.gallery-grid.wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .gallery-grid.tall { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .gallery-item { margin: 0; }
 .gallery-item img { width: 100%; height: auto; display: block; object-fit: cover; background: #ECECEC; }
@@ -221,7 +219,6 @@ p { margin: 0; }
   .centre-photo { width: calc(100% + 48px); margin: -24px -24px 22px; }
   .centre ul { columns: 1; }
   .gallery-grid.wide { grid-template-columns: 1fr; }
-  .gallery-grid.wide .gallery-item, .gallery-grid.wide .gallery-item:nth-child(1), .gallery-grid.wide .gallery-item:nth-child(2) { grid-column: auto; }
   .gallery-grid.tall { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .gallery-group { font-size: 22px; }
   .about { padding-top: 56px; padding-bottom: 56px; }
@@ -251,7 +248,7 @@ p { margin: 0; }
   </div>
 </header>
 
-<a class="announce" href="#boutiques"><div class="wrap" data-i18n="announce"><strong>New boutique: MooRER</strong> · Now open in Altyn Zaman Business and Shopping Center</div></a>
+<a class="announce" href="#moorer"><div class="wrap" data-i18n="announce"><strong>New boutique: MooRER</strong> · Now open in Altyn Zaman Business and Shopping Center</div></a>
 
 <main id="top">
 
@@ -377,6 +374,10 @@ p { margin: 0; }
       <figure class="gallery-item">
         <img src="photos/paul-shark.jpg" alt="Paul&amp;Shark boutique" width="1600" height="1200" loading="lazy">
         <figcaption>Paul&amp;Shark</figcaption>
+      </figure>
+      <figure class="gallery-item" id="moorer">
+        <img src="photos/moorer.jpg" alt="MooRER boutique" width="1600" height="1200" loading="lazy">
+        <figcaption>MooRER</figcaption>
       </figure>
     </div>
     <h3 class="gallery-group" data-i18n="centre2_name">Arkach Business and Shopping Center</h3>
